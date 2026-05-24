@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "rn-run-tracker-app",
-    "slug": "rn-run-tracker-app",
+    "name": "rn-money-tracking-app",
+    "slug": "rn-money-tracking-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "rnruntrackerapp",
+    "scheme": "rnmoneytrackingapp",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
